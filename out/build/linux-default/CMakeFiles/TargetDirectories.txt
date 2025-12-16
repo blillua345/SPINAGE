@@ -1,0 +1,3 @@
+/workspaces/SPINAGE/out/build/linux-default/CMakeFiles/TheSaltySpitoon-.dir
+/workspaces/SPINAGE/out/build/linux-default/CMakeFiles/edit_cache.dir
+/workspaces/SPINAGE/out/build/linux-default/CMakeFiles/rebuild_cache.dir
